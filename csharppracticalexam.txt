@@ -1,0 +1,165 @@
+Q1] write a program to test the equality of two arrays                                       
+
+
+using System;
+class question1
+
+{
+    public static void Main(string[] args)
+    {
+        int[] arr1 = new int[4];
+        for (int i = 0; i < arr1.Length; i++)
+        {
+            arr1[i] = int.Parse(Console.ReadLine());
+        }
+        int[] arr2 = new int[4];
+
+        for (int j = 0; j < arr1.Length; j++)
+        {
+            arr2[j] = int.Parse(Console.ReadLine());
+        }
+    }
+}
+
+
+
+
+Q2]
+
+using system;
+class palindrome
+{
+public static void Main(string [] args)
+{
+Console.("enter a string")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Q6[1]]number pattern
+
+
+using system;
+
+class numberpattern
+{
+public static void Main()
+{
+
+int n = 5; 
+
+for (int i = 1; i<= n; i++)
+{
+for (int j = i; j>=1; j--)
+{
+Console.Writeline(j);
+}
+Console.Writeline();
+}
+}
+} 
+
+
+
+Q3] sum and avg of array elements
+
+
+using System;
+
+class sumavgarray
+{
+static void Main()
+{
+int sum=0;
+int avg=0;
+int [] arr1 = new int [4];
+Console.Writeline("Enter array elements:");
+for(int j = 0;j<arr1.Length;j++)
+{
+arr1[j]=int.Parse(Console.Readline());
+}
+Console.Writeline("Array is :"+arr1);
+for(inti = 0; i<arr1.Length;i++)
+{
+sum+=arr1[i];
+}
+avg=sum/4;
+Console.WriteLine("Sum is:"+sum);
+Console.Writeline("Avg is:"+avg);
+}
+}
+
+
+
+
+
+
+Q5] 
+
+
+
+
+using system;
+
+class primenumber
+{ 
+static void Main()
+{
+Console.WriteLine("enter a no:");
+int no=int.Parse(Console.Readline());
+bool IsPrime= true;
+for (int i =2;i< no/2; i++)
+{
+if (number % i==0)
+{
+IsPrime = false;
+break;
+}
+}
+if (IsPrime)
+{
+Console.Write("no is prime.");
+}
+else
+{
+Console.Write("Number is not prime.");
+}
+Console.ReadLine();
+}
+}
+}
+           
+           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
